@@ -1,10 +1,10 @@
 # Atualização v1.4
 
-# 🧠 Ciclo de Aprendizagem e Adaptação
+# Ciclo de Aprendizagem e Adaptação
 
 ---
 
-## 🔄 Visão Geral do Ciclo
+## Visão Geral do Ciclo
 
 O processo acontece em **4 etapas** principais:
 

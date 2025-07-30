@@ -1,5 +1,4 @@
-## ✅ Atualizações Completas — Nova Experiência de Chat
-
+## ✅ Atualização v1.3
 ---
 
 ## 💬 Chats de Texto e Voz Renovados

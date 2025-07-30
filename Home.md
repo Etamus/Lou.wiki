@@ -4,7 +4,7 @@ Este espaço documenta como funciona a inteligência artificial **Lou**, com foc
 
 ---
 
-## 📚 Índice de Conteúdos
+## Índice de Conteúdos
 
 ### Ciclo de Aprendizagem e Adaptação
 Entenda como a Lou observa seu estilo de escrita e o incorpora nas respostas:
@@ -23,14 +23,14 @@ Veja todas as melhorias recentes na experiência de chat, IA e interface:
 
 ---
 
-## 💬 O que é a Lou?
+## O que é a Lou?
 
 Lou é uma IA assistente com **memória adaptativa**, feita para conversar com você do jeito que você fala.  
 Ela aprende com suas mensagens ao longo do tempo e responde de forma cada vez mais próxima ao seu estilo — sem precisar treinar nada manualmente.
 
 ---
 
-## 🚧 Em Desenvolvimento
+## Em Desenvolvimento
 
 Esta documentação está em constante expansão. Novos tópicos em breve:
 - Integração com comandos personalizados
@@ -39,7 +39,7 @@ Esta documentação está em constante expansão. Novos tópicos em breve:
 
 ---
 
-## 📣 Contribua
+## Contribua
 
 Tem sugestões ou identificou um problema?  
 Abra uma issue ou envie um pull request no repositório principal!

@@ -1,6 +1,3 @@
-## Atualização v1.3
----
-
 ## Chats de Texto e Voz Renovados
 
 - É possível **renomear** canais de texto e voz com facilidade:

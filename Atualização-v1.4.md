@@ -1,5 +1,3 @@
-# Atualização v1.4
-
 # Ciclo de Aprendizagem e Adaptação
 
 ---

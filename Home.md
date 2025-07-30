@@ -2,28 +2,24 @@
 
 Este espaço documenta como funciona a inteligência artificial **Lou**, com foco em aprendizado de estilo, personalização e evolução da experiência de chat.
 
-> ⚙️ Lou é uma IA que aprende com você — seu jeito de falar, seus apelidos, suas expressões — e adapta suas respostas para criar uma conversa mais natural e pessoal.
-
 ---
 
 ## 📚 Índice de Conteúdos
 
-### 🧠 Ciclo de Aprendizagem e Adaptação
+### Ciclo de Aprendizagem e Adaptação
 Entenda como a Lou observa seu estilo de escrita e o incorpora nas respostas:
 - Como o estilo é detectado
 - Como as informações são salvas
 - Como a IA usa isso para responder com naturalidade  
-👉 [Leia mais](./Ciclo-de-Aprendizagem-e-Adaptação.md)
 
 ---
 
-### ✅ Atualizações Completas
+### Atualizações Completas
 Veja todas as melhorias recentes na experiência de chat, IA e interface:
 - Renomear e excluir canais e grupos
 - Perfil pessoal aprimorado
 - IA com comportamento mais humano
 - Melhorias visuais e usabilidade  
-👉 [Leia mais](./Atualizações-Completas.md)
 
 ---
 

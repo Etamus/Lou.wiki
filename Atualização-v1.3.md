@@ -1,7 +1,7 @@
-## ✅ Atualização v1.3
+## Atualização v1.3
 ---
 
-## 💬 Chats de Texto e Voz Renovados
+## Chats de Texto e Voz Renovados
 
 - É possível **renomear** canais de texto e voz com facilidade:
   > Clique com o botão direito no canal → selecione **Renomear**.
@@ -13,7 +13,7 @@
 
 ---
 
-## 🧑‍🤝‍🧑 Grupos Personalizáveis
+## Grupos Personalizáveis
 
 - Criação e exclusão de grupos com apenas um clique direito.
 - Renomeação rápida de grupos com botão direito.
@@ -24,7 +24,7 @@
 
 ---
 
-## 👤 Perfil Pessoal Aprimorado
+## Perfil Pessoal Aprimorado
 
 - Nova tela de perfil:
   - Edite seu **nome** e **imagem de perfil** com facilidade.
@@ -36,7 +36,7 @@
 
 ---
 
-## 💡 IA com Interação Natural
+## IA com Interação Natural
 
 - Tempo de resposta mais **humano e fluido**.
 - Redução de mensagens automáticas excessivas:
@@ -47,7 +47,7 @@
 
 ---
 
-## 📐 Melhorias Visuais e de Usabilidade
+## Melhorias Visuais e de Usabilidade
 
 - Transição entre canais de texto agora é **suave**, sem bugs visuais.
 - A área de digitação foi **reposicionada**, melhorando conforto e legibilidade.
@@ -59,7 +59,7 @@
 
 ---
 
-## 📌 Considerações Finais
+## Considerações Finais
 
 Estas mudanças foram projetadas para tornar a experiência com o chat mais natural, personalizada e agradável — tanto visualmente quanto na forma de interação com a IA.
 

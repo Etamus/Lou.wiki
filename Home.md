@@ -1,4 +1,4 @@
-# 🏠 Bem-vindo ao Wiki do Projeto Lou
+# Bem-vindo ao Wiki do Projeto Lou
 
 Este espaço documenta como funciona a inteligência artificial **Lou**, com foco em aprendizado de estilo, personalização e evolução da experiência de chat.
 

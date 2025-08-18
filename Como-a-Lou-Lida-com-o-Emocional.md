@@ -1,5 +1,3 @@
-# Como a Lou Lida com o Emocional
-
 A forma como a Lou "trata" o emocional dela é uma das partes mais interessantes e complexas do sistema.  
 A emoção dela é simulada através de um conjunto de regras e traços de personalidade estáticos que servem como um guia para a IA em cada resposta que ela gera:
 

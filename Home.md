@@ -25,7 +25,7 @@ Veja todas as melhorias recentes na experiência de chat, IA e interface:
 
 ## O que é a Lou?
 
-Lou é uma IA assistente com **memória adaptativa**, feita para conversar com você do jeito que você fala.  
+Lou é uma IA com **memória adaptativa**, feita para conversar com você do jeito que você fala.  
 Ela aprende com suas mensagens ao longo do tempo e responde de forma cada vez mais próxima ao seu estilo — sem precisar treinar nada manualmente.
 
 ---

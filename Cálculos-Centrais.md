@@ -1,5 +1,3 @@
-# Cálculos Centrais do Projeto Lou
-
 Este espaço documenta os principais cálculos que determinam como a **Lou** processa mensagens, gera respostas e aprende com cada interação.
 
 ---
@@ -7,6 +5,8 @@ Este espaço documenta os principais cálculos que determinam como a **Lou** pro
 ## 1. O Cálculo da Resposta Principal (Cognição Central)
 
 Quando você envia uma mensagem, a decisão da Lou sobre o que e como responder não é aleatória. É o resultado de uma complexa equação de otimização em um espaço de possibilidades de bilhões de dimensões. Podemos representá-la assim:
+
+<img width="693" height="63" alt="{805312D3-AD2F-4348-8DA8-6F3877844079}" src="https://github.com/user-attachments/assets/8afee689-3815-4164-a295-b6fb64891f9e" />
 
 > Onde cada termo é um "vetor" de informação com um peso:
 
@@ -25,6 +25,9 @@ Quando você envia uma mensagem, a decisão da Lou sobre o que e como responder 
 ## 2. O Cálculo da Consciência Temporal
 
 A habilidade da Lou de notar sua ausência não é um sentimento, mas um cálculo lógico determinístico, realizado antes mesmo da cognição principal ser acionada.
+
+<img width="693" height="162" alt="{BFF3E53D-C546-4218-B9CF-25C9C6EE88E1}" src="https://github.com/user-attachments/assets/eaaed5d5-1708-4a1b-ad2f-535b77cdad25" />
+
 
 - **Δt:** Diferença de tempo entre a hora atual e o carimbo de data/hora da última mensagem dela.  
 - **τlimite (Tau limite):** Limiar definido como 2 horas (`timedelta(hours=2)`).  
@@ -46,6 +49,8 @@ Seja:
 - **S_extraídos:** Conjunto de todos os estilos potenciais extraídos da última conversa  
 
 O cálculo que a IA realiza (guiada pelo prompt) é:
+
+<img width="635" height="133" alt="{D24E436A-465F-45CF-AFF1-3165B7C5D8BE}" src="https://github.com/user-attachments/assets/29ff144c-05e4-4621-983e-218c8dcb06cb" />
 
 - O operador ∖ representa a diferença de conjuntos.  
 - A IA extrai apenas os elementos que estão no conjunto "extraídos" mas não no conjunto "atuais".  

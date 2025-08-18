@@ -10,7 +10,7 @@ Quando você envia uma mensagem, a decisão da Lou sobre o que e como responder 
 
 > Onde cada termo é um "vetor" de informação com um peso:
 
-- **F:** É a função de geração de linguagem do modelo Gemini, que busca a resposta mais provável e coerente.  
+- **F:** É a função de geração de linguagem do modelo, que busca a resposta mais provável e coerente.  
 - **P:** Vetor de Personalidade. Derivado do `personality_prompt.json`. Representa um ponto central no "espaço de personalidade". Todas as respostas tentarão minimizar a "distância" até este ponto para se manterem "em personagem".  
 - **H_recente:** Vetor de Histórico Recente. As últimas 20 mensagens do `chat_data`. Ele provê o fluxo e a coerência imediata da conversa.  
 - **C_imediato:** Vetor de Contexto Imediato. Nosso "Bloco de Ordens de Alta Prioridade" ([INSTRUÇÕES PARA ESTA RESPOSTA ESPECÍFICA]). Recebe o maior peso (γ) para forçar a IA a lidar com situações urgentes (como hora errada ou demora na resposta).  
